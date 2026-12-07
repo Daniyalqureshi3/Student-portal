@@ -7,6 +7,8 @@ const Attendence = () => {
       <Layout/>
       <div className="">
         <h1> this is attendnce</h1>
+
+        
       </div>
 
       
