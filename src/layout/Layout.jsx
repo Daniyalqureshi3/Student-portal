@@ -21,6 +21,7 @@ const Layout = () => {
     <Link to="Dasboard" className="flex items-center gap-3 rounded-lg  px-4 py-3 ">
       <MdOutlineDashboard className="text-2xl" />
       <span className="font-medium">Dashboard</span>
+      
     </Link>
 
     <Link to="/Progress" className="flex items-center gap-3 rounded-lg px-4 py-3 text-slate-300  hover:text-white">
