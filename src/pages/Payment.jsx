@@ -6,6 +6,7 @@ const Payment = () => {
     <div className='flex flex-row'>
       {/* add payment meythod */}
       <Layout/>
+      
       <div className="">
         <div className=""></div>
         
